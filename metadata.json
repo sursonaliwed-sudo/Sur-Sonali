@@ -1,0 +1,7 @@
+{
+  "name": "Sur Sonali - Vaani Voice Assistant",
+  "description": "A real-time voice assistant for Sur Sonali Wedding Planner powered by Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
